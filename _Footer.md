@@ -1,3 +1,0 @@
-## License
-
-PrHand Prosthesis license
