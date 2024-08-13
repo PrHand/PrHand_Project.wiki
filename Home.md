@@ -2,7 +2,7 @@
 
 Welcome to the PrHand Prosthesis wiki! This repository contains complete documentation for the construction and operation of the PrHand Prosthesis.
 
-## Table of Contents
+## Sections
 
 1. [Components for Building Your PrHand Prosthesis](https://github.com/PrHand/PrHand_Project/wiki/Components-for-Building-Your-PrHand-Prosthesis)
 2. [Structure Construction](#structure-construction)
@@ -14,6 +14,7 @@ Welcome to the PrHand Prosthesis wiki! This repository contains complete documen
 8. [Outfit](#outfit)
 9. [License](#license)
 
+<!--
 ## Components for Building Your PrHand Prosthesis
 
 Here you'll find a detailed list of the components required to build your PrHand Prosthesis. This includes information on sensors, actuators, and other essential peripherals.
@@ -45,7 +46,7 @@ Instructions for updating the software and firmware of the PrHand Prosthesis. Th
 ## Outfit
 
 Information on how to customize and adapt the outfit of the PrHand Prosthesis for different situations and preferences.
-
+-->
 ## License
 
 PrHand Prosthesis license
