@@ -4,7 +4,12 @@ Note: _Links and images are references._
 
 | Component  | Quantity | Link | Image |
 | :-------------: | :-------------: |:-------------: | :-------------: |
-| Pneumatic Pistons 60N  | 2 | [Link](http://flexgridframework.com/) | ![Texto Alternativo](https://www.amazon.com.br/ref=nav_logo)|
-| Content Cell | Content Cell | Content Cell | Content Cell |
-| Content Cell | Content Cell | Content Cell | Content Cell |
-| Content Cell | Content Cell | Content Cell | Content Cell |
+| Pneumatic Pistons 60N  | 2 | [Link](http://flexgridframework.com/) | ![Text](add_your_image_link)|
+| add_name_component | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
+| add_name_component | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
+| add_name_component | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
+| add_name_component | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
+| add_name_component | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
+| add_name_component | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
+| add_name_component | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
+| add_name_component | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
