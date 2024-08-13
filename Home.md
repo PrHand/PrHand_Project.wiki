@@ -4,7 +4,7 @@ Welcome to the PrHand Prosthesis wiki! This repository contains complete documen
 
 ## Table of Contents
 
-1. [Components for Building Your PrHand Prosthesis](#components-for-building-your-prhand-prosthesis)
+1. [Components for Building Your PrHand Prosthesis](https://github.com/PrHand/PrHand_Project/wiki/Components-for-Building-Your-PrHand-Prosthesis)
 2. [Structure Construction](#structure-construction)
 3. [Motor Configuration](#motor-configuration)
 4. [Electronic Construction](#electronic-construction)
