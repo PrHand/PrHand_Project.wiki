@@ -12,9 +12,8 @@ Welcome to the PrHand Prosthesis wiki! This repository contains complete documen
 6. [How to Connect to the PrHand Prosthesis?](https://github.com/PrHand/PrHand_Project/wiki/How-to-Connect-to-the-PrHand-Prosthesis%3F)
 7. [Updating the PrHand Prosthesis](https://github.com/PrHand/PrHand_Project/wiki/Updating-the-PrHand-Prosthesis)
 8. [Outfit](https://github.com/PrHand/PrHand_Project/wiki/Outfit)
-9. [License](#license)
+<!--9. [License](#license)
 
-<!--
 ## Components for Building Your PrHand Prosthesis
 
 Here you'll find a detailed list of the components required to build your PrHand Prosthesis. This includes information on sensors, actuators, and other essential peripherals.
