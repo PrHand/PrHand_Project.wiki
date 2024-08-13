@@ -5,13 +5,13 @@ Welcome to the PrHand Prosthesis wiki! This repository contains complete documen
 ## Sections
 
 1. [Components for Building Your PrHand Prosthesis](https://github.com/PrHand/PrHand_Project/wiki/Components-for-Building-Your-PrHand-Prosthesis)
-2. [Structure Building](#structure-construction)
-3. [Motor Configuration](#motor-configuration)
-4. [Electronic Construction](#electronic-construction)
-5. [How to Power Up the PrHand Prosthesis?](#how-to-power-up-the-prhand-prosthesis)
-6. [How to Connect to the PrHand Prosthesis?](#how-to-connect-to-the-prhand-prosthesis)
-7. [Updating the PrHand Prosthesis](#updating-the-prhand-prosthesis)
-8. [Outfit](#outfit)
+2. [Structure Building](https://github.com/PrHand/PrHand_Project/wiki/Structure-Building)
+3. [Motor Configuration](https://github.com/PrHand/PrHand_Project/wiki/Motor-Configuration)
+4. [Electronic Construction](https://github.com/PrHand/PrHand_Project/wiki/Eletronic-Construction)
+5. [How to Power Up the PrHand Prosthesis?](https://github.com/PrHand/PrHand_Project/wiki/How-to-Power-Up-the-PrHand-Prosthesis%3F)
+6. [How to Connect to the PrHand Prosthesis?](https://github.com/PrHand/PrHand_Project/wiki/How-to-Connect-to-the-PrHand-Prosthesis%3F)
+7. [Updating the PrHand Prosthesis](https://github.com/PrHand/PrHand_Project/wiki/Updating-the-PrHand-Prosthesis)
+8. [Outfit](https://github.com/PrHand/PrHand_Project/wiki/Outfit)
 9. [License](#license)
 
 <!--
