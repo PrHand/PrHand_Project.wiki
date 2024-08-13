@@ -13,3 +13,7 @@ Note: _Links and images are references._
 | add_name_component | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
 | add_name_component | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
 | add_name_component | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
+
+## License
+
+PrHand Prosthesis license
