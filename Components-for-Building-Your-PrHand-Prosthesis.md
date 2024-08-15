@@ -24,6 +24,8 @@ Note: _Links and images are references._
 | add | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
 | add | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
 
+<!--
 ## License
 
 PrHand Prosthesis license
+-->
