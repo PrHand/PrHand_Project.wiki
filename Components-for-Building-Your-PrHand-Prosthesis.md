@@ -13,15 +13,16 @@ Note: _Links and images are references._
 | Arduino Uno | 1 | [Link](https://pt.aliexpress.com/item/1005005542538583.html?spm=a2g0o.productlist.main.5.529b6ad3pdpQfy&algo_pvid=e0cd75d6-5253-489a-ab94-0b0b9eb72a93&algo_exp_id=e0cd75d6-5253-489a-ab94-0b0b9eb72a93-2&pdp_npi=4%40dis%21BRL%2120.54%214.99%21%21%213.59%210.87%21%40210308a417237233822778337e4986%2112000033474271326%21sea%21BR%210%21ABX&curPageLogUid=jSIY9hJCyxWh&utparam-url=scene%3Asearch%7Cquery_from%3A) | ![Text](add_your_image_link) |
 | DC motor | 1 | [Link](add_your_url_link) | ![Text](add_your_image_link) |
 | Dynamixel | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
-| Dynamixel | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
-| Dynamixel | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
-| Dynamixel | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
-| Dynamixel | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
-| Dynamixel | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
-| Dynamixel | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
-| Dynamixel | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
-| Dynamixel | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
-| Dynamixel | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
+| LED WS2812 | n | [Link](https://www.amazon.com.br/TOPXCDZ-WS2812B-flex%C3%ADvel-individualmente-endere%C3%A7%C3%A1vel/dp/B0C71F5LGX) | ![Text](add_your_image_link) |
+| Polydimethylsilicone (PDMS, Makertech Labs.) | n | [Link](https://www.makertechlabs.com.br/) | ![Text](add_your_image_link) |
+| 263MXL Micrometer Head | n | [Link](https://shop.mastergt.com/product/starrett-263mxl-micrometer-head/) | ![Text](add_your_image_link) |
+| LCM201 | n | [Link](https://pt.farnell.com/omega/lcm201-500n/load-cell-112lb-15vdc-54-to-121deg/dp/3410433?srsltid=AfmBOooKJFp-z0P_c7rwzHbAMQAsQz3Tq_OdkP1PViCOkAXPeVoypuDm) | ![Text](add_your_image_link) |
+| HX711 | n | [Link](https://www.eletrogate.com/modulo-conversor-24bit-hx711-p-celula-de-carga?utm_source=Site&utm_medium=GoogleMerchant&utm_campaign=GoogleMerchant&utm_source=google&utm_medium=cpc&utm_campaign=[MC4]_[G]_[PMax]_Categorias&utm_content=&utm_term=&gad_source=1&gclid=Cj0KCQjwzva1BhD3ARIsADQuPnUipUTfuWjeRESmadkdYjURAR9YGJl9hejvOr6F-kg7m45RFCCiICoaAlKpEALw_wcB) | ![Text](add_your_image_link) |
+| Raspberry PI 3 | n | [Link](https://br.mouser.com/ProductDetail/Raspberry-Pi/SC0073?qs=T%252BzbugeAwjiaAHAA%2F5Vfqw%3D%3D&mgh=1&utm_id=17633168520&gad_source=1&gclid=Cj0KCQjwzva1BhD3ARIsADQuPnUWrzcsVs4SHegAC0kPbCpYPKTgU9gc9Vb5mAScFAi6fNErZLHRif8aAk1nEALw_wcB) | ![Text](add_your_image_link) |
+| add | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
+| add | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
+| add | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
+| add | n | [Link](add_your_url_link) | ![Text](add_your_image_link) |
 
 ## License
 
