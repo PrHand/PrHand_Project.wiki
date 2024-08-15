@@ -45,7 +45,8 @@ Instructions for updating the software and firmware of the PrHand Prosthesis. Th
 ## Outfit
 
 Information on how to customize and adapt the outfit of the PrHand Prosthesis for different situations and preferences.
--->
+
 ## License
 
 PrHand Prosthesis license
+-->
