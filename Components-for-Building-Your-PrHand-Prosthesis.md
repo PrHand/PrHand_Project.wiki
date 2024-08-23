@@ -3,7 +3,7 @@ The following components are required to build a PrHand prosthesis:
 Note: _Links and images are references._
 
 | Component  | Quantity | Link | Image |
-| :-------------: | :-------------: |:-------------: | :-------------: |
+| :-------------: | :-------------: |:-------------: | :----------: |
 | PMMA Filament | - | [Link](https://www.i-fiberoptics.com/fiber-detail.php?id=11) | ![](https://www.deumol.com/images/201803/thumb_img/74_thumb_P_1522006023654.jpg) |
 | PLA Filament | - | [Link](https://www.amazon.com/Filament-TECBEARS-Printing-Dimensional-No-Tangle/dp/B0817W1CLN) | ![](https://m.media-amazon.com/images/I/61dgMvK+2qL._SX522_.jpg)|
 | Advanced Superline Braid Sufix 832 | - | [Link](https://www.amazon.com/Sufix-Braid-Line-Lo-Vis-Green/dp/B00YNQX5S6) | ![](https://m.media-amazon.com/images/I/61GUst-gs2L._AC_SX679_.jpg) |
