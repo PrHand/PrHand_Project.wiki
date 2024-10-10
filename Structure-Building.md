@@ -79,3 +79,6 @@ The order in which the pieces are joined is as follows:
 *After making about 3 turns, pass the thread through the middle as shown and tie the knot. Make about 3 knots too.*
 
 ---
+
+[Next Page](https://github.com/PrHand/PrHand_Project/wiki/Motor-Configuration)
+
