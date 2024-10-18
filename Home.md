@@ -8,7 +8,7 @@ Welcome to the PrHand Prosthesis wiki! This repository contains complete documen
 2. [3D Parts](https://github.com/PrHand/PrHand_Project/wiki/3D-Parts)
 3. [Structure Building](https://github.com/PrHand/PrHand_Project/wiki/Structure-Building)
 4. [Motor Configuration](https://github.com/PrHand/PrHand_Project/wiki/Motor-Configuration)
-5. [Electronic Construction](https://github.com/PrHand/PrHand_Project/wiki/Eletronic-Construction)
+5. [Eletronic Construction](https://github.com/PrHand/PrHand_Project/wiki/Eletronic-Construction)
 6. [How to Power Up the PrHand Prosthesis?](https://github.com/PrHand/PrHand_Project/wiki/How-to-Power-Up-the-PrHand-Prosthesis%3F)
 7. [How to Connect to the PrHand Prosthesis?](https://github.com/PrHand/PrHand_Project/wiki/How-to-Connect-to-the-PrHand-Prosthesis%3F)
 8. [Updating the PrHand Prosthesis](https://github.com/PrHand/PrHand_Project/wiki/Updating-the-PrHand-Prosthesis)
