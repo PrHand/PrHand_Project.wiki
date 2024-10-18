@@ -80,5 +80,5 @@ The order in which the pieces are joined is as follows:
 
 ---
 
-[Next Page](https://github.com/PrHand/PrHand_Project/wiki/Motor-Configuration)
+[Next Page: Motor Configuration](https://github.com/PrHand/PrHand_Project/wiki/Motor-Configuration)
 
