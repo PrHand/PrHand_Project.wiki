@@ -2,7 +2,7 @@
 
 The order in which the pieces are joined is as follows:
 
-### Step 1: Thread a thread joining the finger pieces together
+### Step 1: Thread a thread joining the finger pieces together (FilaFlex 60A 1.75mm)
 
 ![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation1-gif.gif)
 ![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation2-gif.gif)
@@ -11,7 +11,7 @@ The order in which the pieces are joined is as follows:
 
 ---
 
-### Step 2: Make a knot
+### Step 2: Make a knot (Advanced Superline Braid Sufix 832)
 
 ![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation3-gif.gif)
 ![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation4-gif.gif)
@@ -20,7 +20,7 @@ The order in which the pieces are joined is as follows:
 
 ---
 
-### Step 3: Walk the path
+### Step 3: Walk the path (Advanced Superline Braid Sufix 832)
 
 ![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation5-gif.gif)
 
@@ -29,7 +29,7 @@ The order in which the pieces are joined is as follows:
 
 ---
 
-### Step 4: Finish the path and tie the knot
+### Step 4: Finish the path and tie the knot (Advanced Superline Braid Sufix 832)
 
 ![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation6-gif.gif)
 
@@ -38,7 +38,7 @@ The order in which the pieces are joined is as follows:
 
 ---
 
-### Step 5: Walk the another path
+### Step 5: Walk the another path (Advanced Superline Braid Sufix 832)
 
 ![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation7-gif.gif)
 
@@ -46,25 +46,25 @@ The order in which the pieces are joined is as follows:
 
 ---
 
-### Step 6: Keep walking the path
+### Step 6: Keep walking the path (Advanced Superline Braid Sufix 832)
 
 ![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation8-gif.gif)
 
 ---
 
-### Step 7: Keep walking the path
+### Step 7: Keep walking the path (Advanced Superline Braid Sufix 832)
 
 ![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation9-gif.gif)
 
 ---
 
-### Step 8: Keep walking the path
+### Step 8: Keep walking the path (Advanced Superline Braid Sufix 832)
 
 ![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation10-gif.gif)
 
 ---
 
-### Step 9: Finishing the path
+### Step 9: Finishing the path (Advanced Superline Braid Sufix 832)
 
 ![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation11-gif.gif)
 
@@ -72,7 +72,7 @@ The order in which the pieces are joined is as follows:
 
 ---
 
-### Step 10: Finishing the path
+### Step 10: Finishing the path (Advanced Superline Braid Sufix 832)
 
 ![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation12-gif.gif)
 
