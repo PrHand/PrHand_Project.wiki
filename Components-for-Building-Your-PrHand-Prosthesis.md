@@ -24,7 +24,7 @@ Note: _Links and images are references._
 
 
 ---
-[Next Page](https://github.com/PrHand/PrHand_Project/wiki/Structure-Building)
+[Next Page: 3D Parts](https://github.com/PrHand/PrHand_Project/wiki/3D-Parts)
 
 <!--
 ## License
