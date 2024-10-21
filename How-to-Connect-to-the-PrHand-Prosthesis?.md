@@ -2,7 +2,7 @@ pass
 
 ---
 
-[Next Page](https://github.com/PrHand/PrHand_Project/wiki/Updating-the-PrHand-Prosthesis)
+[Next Page: Updating the PrHand Prosthesis](https://github.com/PrHand/PrHand_Project/wiki/Updating-the-PrHand-Prosthesis)
 
 <!--
 ## License
