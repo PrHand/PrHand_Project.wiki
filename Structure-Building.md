@@ -89,5 +89,21 @@ Note: Leave the line long, about 6cm beyond the length of your finger.*
 
 ---
 
+### Step 12: Cut 3 pieces of hose and place them in the indicated parts (Mangueira material)
+
+![](https://github.com/PrHand/PrHand_Project/blob/main/images/pt5.png)
+
+Position the pieces in the indicated locations, and pass the wire from step 11 inside, after that, secure the hoses with a plastic clamp as in the photo below
+
+![](https://github.com/PrHand/PrHand_Project/blob/main/images/pt6.png)
+
+---
+
+### Step 13: SILICONE
+
+![](https://github.com/PrHand/PrHand_Project/blob/main/images/pt5.png)
+
+---
+
 [Next Page: Motor Configuration](https://github.com/PrHand/PrHand_Project/wiki/Motor-Configuration)
 
