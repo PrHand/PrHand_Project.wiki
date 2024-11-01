@@ -80,5 +80,14 @@ The order in which the pieces are joined is as follows:
 
 ---
 
+### Step 11: Pass the thread through the middle of the hole (Advanced Superline Braid Sufix 832)
+
+![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation13-gif.gif)
+
+*Pass the thread through the middle of the fingertip hole, and then tie a knot to secure it well (it could be about 3).
+Note: Leave the line long, about 6cm beyond the length of your finger.*
+
+---
+
 [Next Page: Motor Configuration](https://github.com/PrHand/PrHand_Project/wiki/Motor-Configuration)
 
