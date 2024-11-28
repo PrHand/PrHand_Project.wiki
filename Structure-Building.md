@@ -105,5 +105,16 @@ Position the pieces in the indicated locations, and pass the wire from step 11 i
 
 ---
 
+### Step 14: Fit parts 8 and 5 respectively as shown in the image below
+
+![](https://github.com/PrHand/PrHand_Project/blob/main/images/pt10.png)
+
+---
+
+### Step 15: Pass the thread through your hand, following the appropriate paths
+
+![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation14-gif.gif)
+
+---
 [Next Page: Motor Configuration](https://github.com/PrHand/PrHand_Project/wiki/Motor-Configuration)
 
