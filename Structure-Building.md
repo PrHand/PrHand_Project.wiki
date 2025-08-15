@@ -111,9 +111,15 @@ Position the pieces in the indicated locations, and pass the wire from step 11 i
 
 ---
 
-### Step 15: Pass the thread through your hand, following the appropriate paths
+### Step 15: Pass the thread through your PrHand, following the appropriate paths
 
 ![](https://github.com/PrHand/PrHand_Project/blob/main/images/animation14-gif.gif)
+
+---
+
+### Step 16: After completing the previous steps, your prosthesis should look like this (with silicone on the fingers):
+
+![](https://github.com/PrHand/PrHand_Project/blob/main/images/pt11.png)
 
 ---
 [Next Page: Motor Configuration](https://github.com/PrHand/PrHand_Project/wiki/Motor-Configuration)
