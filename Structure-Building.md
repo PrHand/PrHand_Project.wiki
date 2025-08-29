@@ -122,5 +122,29 @@ Position the pieces in the indicated locations, and pass the wire from step 11 i
 ![](https://github.com/PrHand/PrHand_Project/blob/main/images/pt11.png)
 
 ---
+
+### Step 17: Now, cut the filaflex 2.75mm..... x cm and make knut like initials steps
+
+![]()
+
+---
+
+### Step 18: nó do fio de pescador
+
+![]()
+
+---
+
+### Step 19:
+
+![]()
+
+---
+
+### Step 20:
+
+![]()
+
+---
 [Next Page: Motor Configuration](https://github.com/PrHand/PrHand_Project/wiki/Motor-Configuration)
 
